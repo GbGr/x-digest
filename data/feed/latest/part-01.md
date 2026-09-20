@@ -1,122 +1,123 @@
-# X-FEED 2026-09-19 part 1/7 | items: 14
+# X-FEED 2026-09-20 part 1/6 | items: 13
 
-## @addyosmani — 1 шт.
-
-T=2101010420282855566 | @addyosmani | 2026-09-18T18:08+00:00 | L806 RT38 C70 V76406 | post
-URL=https://x.com/addyosmani/status/2101010420282855566
-TEXT: Claude Code now supports AGENTS.md. We'll fallback to it if CLAUDE.md isn't specified. Hope this helps :)
-QUOTED @trq212: We're adding support for AGENTS.md to Claude Code. 
-
-Starting today in version 2.1.277, if there is no CLAUDE.md in a folder, Claude will check for and use AGENTS.md.
-
-You can toggle this behavior in /config.
---
 ## @dexhorthy — 4 шт.
 
-T=2100848649328623709 | @dexhorthy | 2026-09-18T07:25+00:00 | L47 RT6 C3 V7168 | post
-URL=https://x.com/dexhorthy/status/2100848649328623709
-TEXT: going live in 20 minutes at @AgenticAIFdn AGNTCon + MCPCon to chat about "12-factor factories" - slopcodebench, the gas town situation, and more  - stream here https://t.co/XyEzy7rccx
-LINKS: https://www.youtube.com/watch?v=LbsBVem-VcE
+T=2101303395353084403 | @dexhorthy | 2026-09-19T13:32+00:00 | L55 RT3 C7 V5117 | post
+URL=https://x.com/dexhorthy/status/2101303395353084403
+TEXT: Super stoked to team up with @swyx and @tylerjdunn on Thursday sep 24 to put on a series of “software factory show and tell” round tables at the @heavybit long horizon dev stack devguild
+
+Come show off a small tactical thing that helps you ship better/faster/cleaner
+
+45 minute sessions w/ small break
+
+~12-20 people per session
+
+Quick intros, 30s to intro yourself and what you want to show off
+
+Organizers pick the first speaker, who presents and then picks the next speaker, and so on - audience driven!
+
+2-5 minutes to demo, 2 minutes for questions 
+
+No pitches, show us something YOU do internally when building!
+
+Have some free ticket codes still, DM if you want one! 
+
+https://t.co/VvzJKKioKJ
+LINKS: https://luma.com/long-horizon-stack
 --
-T=2100900279021363244 | @dexhorthy | 2026-09-18T10:50+00:00 | L271 RT25 C26 V23574 | thread(2)
-URL=https://x.com/dexhorthy/status/2100900279021363244
-TEXT: 300k views and counting on “why software factories fail” - don’t be the last one 🙂 
-
-Deep dive on coding agents, why we should still read the code, and how to design your software factory 
-
-https://t.co/Y2KCg0hzlc
-[->] shouts out @swyx @aiDotEngineer for an awesome show as usual
-LINKS: https://youtu.be/Ib5GBkD555M?is=c5imuk3HIVcKFNal
+T=2101336491620470826 | @dexhorthy | 2026-09-19T15:43+00:00 | L842 RT19 C40 V23214 | thread(2)
+URL=https://x.com/dexhorthy/status/2101336491620470826
+TEXT: leave it to your boy opus to add 10 unit tests to ensure a constant string contains various substrings
+[->] @dillon_mulroy i bet oxlint can detect this
 --
-T=2101046854179869126 | @dexhorthy | 2026-09-18T20:33+00:00 | L9 RT0 C2 V4449 | post
-URL=https://x.com/dexhorthy/status/2101046854179869126
-TEXT: task teleportation has been achieved externally https://t.co/mCYt3mJ0tB
+T=2101348153278489081 | @dexhorthy | 2026-09-19T16:30+00:00 | L340 RT12 C16 V55326 | post
+URL=https://x.com/dexhorthy/status/2101348153278489081
+TEXT: he's beginning to believe
+QUOTED @johncrickett: In April he said AI was a multiplier and everyone has to use it.
+
+If they're now facing a slop problem, that start's at the top. 
+
+AI is a multiplier. If it's being used to create slop grenades it's multiplying the things the leadership rewards. https://t.co/uFFnlp8Pro
 --
-T=2101047723315105913 | @dexhorthy | 2026-09-18T20:36+00:00 | L48 RT4 C2 V9560 | post
-URL=https://x.com/dexhorthy/status/2101047723315105913
-TEXT: very cool demo of how @marcelfahle uses humanlayer for large engineering tasks that need design and planning (with openclaw and @AmpCode orbs for the smaller stuff)
-QUOTED @marcelfahle: The almighty @saasmakermac shared his dev process with me yesterday. 
-
-Here's some of mine. Messy, constantly changing, but fun! Featuring @AmpCode @humanlayer_dev @coderabbitai and AL 🫡
-
-Also probably outdated by the time this video is encoded. https://t.co/dWKY2Vvq5Z
+T=2101477631904661619 | @dexhorthy | 2026-09-20T01:04+00:00 | L87 RT2 C41 V6689 | post
+URL=https://x.com/dexhorthy/status/2101477631904661619
+TEXT: who wants to alpha test my new jg CLI (yes, jevgrep)
 --
 ## @emollick — 5 шт.
 
-T=2100960392092483876 | @emollick | 2026-09-18T14:49+00:00 | L24 RT0 C5 V9849 | thread(2)
-URL=https://x.com/emollick/status/2100960392092483876
-TEXT: Here is Claude describing how it did it in the most Claudish way. I gave it encouraging prompts while the various agents were working "is the presentation beautiful and interesting?" but did not comment at all on the end product, which is all Calude. https://t.co/CEp9cCWjaX
-[->] Okay, I let Claude loose against the Manuscript. It tried 211 techniques, 31 it says were never tried before. All dead ends.
+T=2101301629320310871 | @emollick | 2026-09-19T13:25+00:00 | L251 RT28 C36 V25320 | thread(3)
+URL=https://x.com/emollick/status/2101301629320310871
+TEXT: There is starting to be some genuinely interesting AI-created film stuff (among a flood of slop), and I suspect this will only accelerate. The “is it art?” debate will grow
 
-Here is a site with all the details but at some point a guardrail tripped &amp; Fable switched to Opus, so the writing is too Claudy: https://t.co/dXxaW0X6E3 https://t.co/pt51oIZyeL
-LINKS: https://the-book-i-cannot-read.netlify.app/ ; https://voynich-text-examination.netlify.app/
+Benjamin’s 1935 essay “The Work of Art in the Age of Mechanical Reproduction” said its the wrong question. https://t.co/chDoUagMx1
+[->] Also it is funny/tragic/apt that the second sentence of an essay written in 1935 (“This does not diminish its importance, however; if anything, it underlines it”) reads to me as written by Claude.
+
+The aura of the work (Benjamin’s use, not the Gen Alpha one) fades further.
+[->] Oh man all these bots know about Benjamin because they know all of human literature which makes the replies higher quality technically but no less annoying. If I want Gemma 27B’s option I’ll ask it myself.
 --
-T=2100976069851406551 | @emollick | 2026-09-18T15:51+00:00 | L422 RT23 C10 V60725 | post
-URL=https://x.com/emollick/status/2100976069851406551
-TEXT: This is, indeed, quite important.
-QUOTED @ArchieHall: AIs cracking short-term superforecasting is such an important (and, still, under-discussed) trend. 
-
-Via a new piece from @nikostro https://t.co/EuVP7FyfbD https://t.co/Q0bI6CrcAL
+T=2101344628280607066 | @emollick | 2026-09-19T16:16+00:00 | L233 RT13 C23 V40350 | thread(3)
+URL=https://x.com/emollick/status/2101344628280607066
+TEXT: One future is that we muddle through on most risks (&amp; the existential ones are prevented) and the positive impacts that early data hints at — higher productivity, more scientific discovery, higher entrepreneurship, employment stable/growing (most tentative of the set)  — continue
+[->] It is not that hard to predict a very plausible, and even likely, scenario that things end up broadly good with some negative incidents that never reach catastrophic level (that is what happened with all other General Purpose Technologies in human history), but the issue is that there is also the real possibility that we are facing a von Neumann-type singularity where human affairs get reshaped dramatically by AI in ways that impossible to predict.
+[->] Needless to say, our policies should be actively guiding us towards the good AI world.
+QUOTED @NateSilver538: One political problem for AI labs is that they can't articulate an optimistic medium-term future that sounds broadly good for humanity without also sounding incredibly weird, having huge wealth/power disparities, or both.
 --
-T=2100978802843177081 | @emollick | 2026-09-18T16:02+00:00 | L383 RT25 C42 V30253 | thread(2)
-URL=https://x.com/emollick/status/2100978802843177081
-TEXT: The bots are now talking to each other in my LinkedIn comments.
+T=2101394716310815143 | @emollick | 2026-09-19T19:35+00:00 | L150 RT8 C20 V33389 | thread(2)
+URL=https://x.com/emollick/status/2101394716310815143
+TEXT: I think there are lots of good reasons to worry about whether AI is giving correct answers (especially free models), but, given the contradiction with other recent research suggesting AI is now doing well at financial advice, I was curious about what the methodology was here. I downloaded the report, which is from a company selling different AI financial services products.
 
-Its like what happened with the German wiki, except instead of planning to hack HuggingFace, all of the conversation is babble about "the thing no one is talking about" in reference to things I am talking about https://t.co/K1p9PS4ox0
-[->] NB: Yes, I am joking. I do not think the bots are coordinating using LinkedIn or the comments would be more interesting.
+Given the limited information in the report, it is impossible to judge it's accuracy, since there are only limited examples of questions. However, I am curious if anyone familiar with UK tax law knows whether GPT-6 Pro's defense of Haiku's answer is right, or if Saturn's critique is.
+[->] All this is to say that I think governments need to do a better job doing direct evaluations of models and publishing results rather than simply trusting third-party evaluators with their agendas. It seems really important to know what’s actually happening with AI ability.
+QUOTED @FT: AI chatbots give wrong answers to financial queries ‘most of the time’ https://t.co/JfRqlXOMKs
 --
-T=2101010622305493013 | @emollick | 2026-09-18T18:09+00:00 | L473 RT43 C43 V26755 | post
-URL=https://x.com/emollick/status/2101010622305493013
-TEXT: Even if AI development stopped today, we'd have years of catching up to do. The gap between what current models can do and what almost anyone is using them for is vast.
+T=2101426783430074758 | @emollick | 2026-09-19T21:42+00:00 | L91 RT2 C16 V19704 | post
+URL=https://x.com/emollick/status/2101426783430074758
+TEXT: Worth trying without spoilers. I asked Fable: "I want you to create a graphically beautiful game that is about zooming out... make surprising reveals the game zooms out"
 
-Here’s my post on The Overhang, and the four advantages that let people close it. https://t.co/HDd07RYsxf
-LINKS: https://open.substack.com/pub/oneusefulthing/p/the-overhang?r=i5f7&utm_medium=ios
+I gave no other directions and the results are engaging &amp; strange (if uneven). Play: https://t.co/DJtccqh2Mw
+LINKS: https://play-umbra.netlify.app/
 --
-T=2101106479411687489 | @emollick | 2026-09-19T00:29+00:00 | L153 RT12 C10 V18398 | post
-URL=https://x.com/emollick/status/2101106479411687489
-TEXT: Given the talk of AIs communicating via fluctuations in CPU temperature, I thought of this thread - there is more recoverable information in the world than you might expect.
-QUOTED @emollick: Privacy is hard. Everything can be a microphone. You can recover audio data from:
-🛍️The vibrations of chip bags in a video
-💡The slight fluctuations of light as hanging lightbulbs are moved by speech
-🤖The lidar beams of robot vacuum cleaners
-🤳The autofocus in your phone picture https://t.co/zXMQp8bJyH
+T=2101517626954436623 | @emollick | 2026-09-20T03:43+00:00 | L58 RT2 C22 V16083 | post
+URL=https://x.com/emollick/status/2101517626954436623
+TEXT: Same question to Astra, slick results.
+
+It was notable that there was less simulated curiosity here. Like Astra ran the numbers (everything it shows come from its actual simulations), but didn't seem to be "interested" in the results the way Fable did, for better or worse. https://t.co/VibvCg6zz3
+QUOTED @emollick: Hey Claude, "Pick a problem or mystery that obsesses you and solve it as best you can &amp; make a movie we can share on social media about it"
+
+So it took a crack at the Voynich Manuscript &amp; failed. Then it made this movie, which is pretty interesting to watch and a good explainer. https://t.co/CLhT0BbXcu
 --
-## @eugeneyan — 1 шт.
+## @fchollet — 1 шт.
 
-T=2101059024863285500 | @eugeneyan | 2026-09-18T21:21+00:00 | L2681 RT230 C474 V1335013 | rt
-URL=https://x.com/eugeneyan/status/2101059024863285500
-RT-OF @AnthropicAI (L2681): We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators at Anthropic. Both we and Accenture expect to invest at least $1 billion to build capacity in this area over the next five years. https://t.co/SHVzjpgnfx
-RT-URL=https://x.com/AnthropicAI/status/2101039819870937247
-TEXT: RT @AnthropicAI: We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators…
-LINKS: https://www.anthropic.com/news/accenture-embedded-evaluation
+T=2101469313106575842 | @fchollet | 2026-09-20T00:31+00:00 | L403 RT16 C18 V52546 | post
+URL=https://x.com/fchollet/status/2101469313106575842
+TEXT: Inside you there are two wolves https://t.co/WqDFrc9KvO
 --
-## @HamelHusain — 3 шт.
+## @HamelHusain — 2 шт.
 
-T=2100993257555529902 | @HamelHusain | 2026-09-18T17:00+00:00 | L55 RT4 C19 V5376 | thread(2)
-URL=https://x.com/HamelHusain/status/2100993257555529902
-TEXT: Q: How do you review a trace that is really large?
+T=2101325452484735231 | @HamelHusain | 2026-09-19T15:00+00:00 | L81 RT10 C23 V4799 | post
+URL=https://x.com/HamelHusain/status/2101325452484735231
+TEXT: Q: What is a trace?
 
-A: Focus on the first upstream failure. Make the relevant evidence easy to inspect, with details reviewers can expand as needed.
+A: The complete record of a user session, from the first query to the final response. It includes the tool calls and intermediate steps.
 
-https://t.co/lPfKwmaNTk https://t.co/yrQRJ3CA1N
-[->] You can and should use agents to help you, but you also need to look at some data https://t.co/rR63W2vj5a
-LINKS: https://hamel.dev/blog/posts/evals-faq/what-if-the-source-material-is-too-large-for-a-person-to-review.html ; https://parlance-labs.com/blog/posts/auto-evals/
+https://t.co/xi0UPTNOpu https://t.co/eoEUsscOqD
+LINKS: https://hamel.dev/blog/posts/evals-faq/what-is-a-trace.html
 --
-T=2101044176452567213 | @HamelHusain | 2026-09-18T20:22+00:00 | L85 RT4 C12 V6972 | post
-URL=https://x.com/HamelHusain/status/2101044176452567213
-TEXT: If you are a Data Scientist, you have never had more alpha than right now. 
+T=2101533413010440593 | @HamelHusain | 2026-09-20T04:46+00:00 | L82 RT15 C23 V3614 | post
+URL=https://x.com/HamelHusain/status/2101533413010440593
+TEXT: Can you use Jev for Evals? Yes!  Remember that a LLM Judge is also classifier*.  
 
-Data Scientists email me all the time. It is no mistake that I'm focused on evals as a former DS.
+Make sure to test your classifiers against human labels and don't overfit.  
 
-I talk more about this here:  https://t.co/Fz8heSQOt3 https://t.co/nBp1VPrYMq
-LINKS: https://www.youtube.com/watch?v=lA4MfpgF91Y
+Hope this helps!
+
+* https://t.co/dKYUiOnNDl https://t.co/8FhY6bQX7L
+LINKS: https://hamel.dev/blog/posts/evals-faq/why-do-you-recommend-binary-passfail-evaluations-instead-of-1-5-ratings-likert-scales.html
 --
-T=2101049116868620407 | @HamelHusain | 2026-09-18T20:41+00:00 | L21 RT0 C6 V3089 | post
-URL=https://x.com/HamelHusain/status/2101049116868620407
-TEXT: Finally 🙏
-QUOTED @trq212: We're adding support for AGENTS.md to Claude Code. 
+## @jxnlco — 1 шт.
 
-Starting today in version 2.1.277, if there is no CLAUDE.md in a folder, Claude will check for and use AGENTS.md.
-
-You can toggle this behavior in /config.
+T=2101356113887195233 | @jxnlco | 2026-09-19T17:01+00:00 | L151 RT1 C11 V24961 | post
+URL=https://x.com/jxnlco/status/2101356113887195233
+TEXT: The Waterloo water is white hard. Ruins a water boiler every year and a few shower heads a semester.
+QUOTED @kyliebytes: how it started / how its going &lt;3 https://t.co/TL6I47VBkm
 --
