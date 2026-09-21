@@ -1,114 +1,81 @@
-# X-FEED 2026-09-20 part 5/6 | items: 7
+# X-FEED 2026-09-21 part 5/5 | items: 3
 
-## @omarsar0 (продолжение)
+## @thorstenball — 1 шт.
 
-T=2101508064234893731 | @omarsar0 | 2026-09-20T03:05+00:00 | L101 RT10 C16 V7448 | rt
-URL=https://x.com/omarsar0/status/2101508064234893731
-RT-OF @dair_ai (L101): Impressive paper showing the impact of a good harness.
+T=2101710983085306145 | @thorstenball | 2026-09-20T16:32+00:00 | L365 RT17 C38 V39588 | post
+URL=https://x.com/thorstenball/status/2101710983085306145
+TEXT: This blew up beyond anything I expected.
 
-Improves Qwen3-8B from 41.2% to 91.8% on long-horizon robot tasks without any change to the model.
+The responses are surprising too:
 
-The gain comes from the harness.
+40% says that, duh, this is already the reality at my job. Yes, at mine too.
 
-GAVEL keeps an explicit graph world model holding object relations, action preconditions and effects, and probabilistic beliefs about where unobserved objects are.
+Another 40% agrees with some adjustments and different timelines.
 
-Before the robot executes an LLM-generated action, the graph predicts what that action would do.
+Then 20% disagree. Of those that disagree, some, of course, call me an idiot and that I only build CRUD apps and so on. Not surprising, it's the Internet after all.
 
-Violations get caught, and the ones whose fix follows directly from the world model get repaired without calling the model again.
+But there are two other categories of criticism that I find fascinating.
 
-Only errors that need semantic reasoning go back to the LLM.
+One is that people say I work on AI and that is why I would predict AI to take over. The shovel seller says you should dig, is the criticism. I get it. But in my case they have the causality backwards: I work on agents, and have done so for nearly two years now, because I thought and still think that this is the biggest lever for developer productivity I've seen in my career. I'm talking about shovels and am in the shovel business because I think everyone should have one, not the other way around.
 
-On BEHAVIOR-1K across 500 multi-task instructions, success rises from 19.9% to 92.6%. Reasoning over the distribution of possible object locations also reorders the remaining subtasks and cuts travel distance about 5.4%.
+The other critique is... strange, somewhat: people get offended by the predictions I shared here and get mad at me as if these were not predictions but wishes.
 
-Why does it matter?
+Listen: I do not wish for anyone to be priced out of building software when I predict that some people will be. The weatherman doesn't want it to rain when he says there's gonna be showers on Tuesday.
 
-Many long-horizon agent failures are state-tracking failures rather than reasoning failures, and a symbolic model sitting outside the LLM catches them cheaply.
+I'm merely predicting what I think will happen.
 
-Paper: https://t.co/WcQ7ygGkMF
-RT-URL=https://x.com/dair_ai/status/2101494059898655108
-TEXT: RT @dair_ai: Impressive paper showing the impact of a good harness.
+I didn't say it's good or bad. I didn't say PMs shouldn't exist or Italian shoemakers.
 
-Improves Qwen3-8B from 41.2% to 91.8% on long-horizon robot tasks with…
-LINKS: https://academy.dair.ai/papers/gavel-graph-world-models-for-verified-and-efficient-long-horizon-llm-task-planni-2609.19315
+I'm making a prediction on what I think is going to happen, that's different from wishing what will happen.
+
+That being said: I wasn't always delighted about how things were going. I loved typing out code (I'm faster than you, pal), I loved debugging by hand, I loved my editor and my shell and my color themes. And AI and agents took a lot of that away from me.
+
+But I also hate being inefficient and 1.5yrs ago it became pretty clear to me that to continue writing code by hand will be inefficient and a waste of time. So I adapted.
+
+And now, with the latest generation of models, I'm having a ton of fun again: Fabel and Astra let me do things I never would've done by hand and now they also do the shitty parts and don't leave me to do the remaining shitty 10% to get it shipped.
+
+I'm excited and optimistic and think there's a ton of stuff to build and now we have superpowers that let us build more, faster; superpowers that truly let us shoot for the moon.
+QUOTED @thorstenball: Most predictions I see are still way too conservative.
+
+Here's mine https://t.co/7eWzmTqZZ5
 --
-## @rasbt — 2 шт.
+## @Tim_Dettmers — 1 шт.
 
-T=2101312413643473255 | @rasbt | 2026-09-19T14:08+00:00 | L317 RT25 C18 V30130 | post
-URL=https://x.com/rasbt/status/2101312413643473255
-TEXT: Interesting new insights into the old AdamW vs Muon debate: Muon seems to do better because it reduces memorization.
-QUOTED @CalcCon: 𝗔𝗱𝗮𝗺𝗪 𝘃𝘀. 𝗠𝘂𝗼𝗻: α, 𝗢𝘃𝗲𝗿𝗳𝗶𝘁𝘁𝗶𝗻𝗴, 𝗮𝗻𝗱 𝗠𝗲𝗺𝗼𝗿𝗶𝘇𝗮𝘁𝗶𝗼𝗻. A quick update on our WeightWatcher experiments comparing AdamW with the newer Muon optimizer.
-
-We trained a single-head nanoGPT model with both optimizers across five seeds. We then used WeightWatcher to study the weight-matrix spectra and several forms of memorization.
-
-The top plot shows the average raw α.
-
-AdamW produces relatively stable α values. Muon is much noisier. Its ESDs vary substantially across layers, which makes α harder to estima
+T=2101799572053930386 | @Tim_Dettmers | 2026-09-20T22:24+00:00 | L206 RT18 C13 V13561 | rt
+URL=https://x.com/Tim_Dettmers/status/2101799572053930386
+RT-OF @deliprao (L206): I spent some time investigating @typesafeai's Jev and striking to see them use a similar abstraction as autorubric -- released 8 months ago and to be presented at @COLM_conf next month. Our criterion types map 1:1 to Jev's Noul/Score/Choice: https://t.co/jFPhTz1AzG https://t.co/oR1tOkFWmU
+RT-URL=https://x.com/deliprao/status/2101732243848732895
+TEXT: RT @deliprao: I spent some time investigating @typesafeai's Jev and striking to see them use a similar abstraction as autorubric -- release…
+LINKS: https://arxiv.org/abs/2603.00077
 --
-T=2101313945835368684 | @rasbt | 2026-09-19T14:14+00:00 | L790 RT96 C36 V32892 | thread(2)
-URL=https://x.com/rasbt/status/2101313945835368684
-TEXT: Inference scaling part 1.
-Starting with a modded text generation function (temperature scaling, top-p filtering, multinomial sampling) to generate diverse outputs for self-consistency and best-of-N (improving answer accuracy by>2x)
+## @trq212 — 1 шт.
 
-00:00 Introduction and recap
-00:31 Training-time and inference-time scaling
-07:52 What we'll implement
-11:47 Notebook setup and model loading
-17:43 Building a flexible text generation function
-24:40 Chain-of-thought prompting
-28:26 Sampling and output diversity
-33:43 Next-token logits and greedy decoding
-38:20 Temperature scaling step by step
-42:46 Softmax and token probabilities
-47:42 Multinomial sampling
-54:51 Adding temperature sampling to text generation
-59:31 Top-p filtering step by step
-1:10:23 Adding top-p filtering to text generation
-1:13:43 Sampling and LLM watermarking
-1:16:01 Self-consistency and majority voting
-1:20:36 Implementing self-consistency
-1:29:02 MATH-500 results
-1:35:01 Accuracy and compute tradeoffs
-1:36:50 Next steps and self-refinement
-[->] And a link to the video on YouTube: https://t.co/9Y5WCVELZ4
-LINKS: https://youtu.be/t5y-kS9nNxU
---
-## @sayashk — 1 шт.
+T=2101844435353145452 | @trq212 | 2026-09-21T01:22+00:00 | L718 RT14 C52 V105672 | post
+URL=https://x.com/trq212/status/2101844435353145452
+TEXT: there is something about video games that give high stakes and responsibilities to young people who couldn’t really get them irl
 
-T=2101566410703159663 | @sayashk | 2026-09-20T06:57+00:00 | L28 RT5 C2 V2100 | rt
-URL=https://x.com/sayashk/status/2101566410703159663
-RT-OF @joshua_saxe (L28): POV on catastrophic cyber risk
+but it is a fine line and at some point you need to graduate
+QUOTED @antinertia: i was 14yo, undead mage, freshly lvl 60
 
-* We're in a new era, the right side of the cyber incident damages distribution will get fatter and elongated, making unprecedentedly large cyber incidents possible.
-* We'll continue to see the old regime of human bottlenecked cyber attack workflows too; this is *not* catastrophic and will account for most damages near-term.
-* But we'll now progressively uncover new categories of rare high impact risks for as long as offense improves and defense fails to price in the new risks.
-* What'll characterize the new fat tail is breadth in attackers' ability to leverage parallelized agent swarms (precursor: oai/hf), depth (hacktron's /goal based vuln research and exploit dev to hack openai, meta, slack), and motive (actors that want to do catastrophic damage, like geopolitical actors and nihilists; e.g. a Russian worm devastating the Ukrainian economy).
-* As @random_walker and @sayashk point out in their most recent piece, a fattening and elongating damages tail doesn't require superintelligence, only that capability keeps rising, and AI cost keeps falling, and defenders keep failing to price in the new risks.
+late at night, a group was looking for a mage
 
-What we should do:
-* Treat each sample from the fat tail as a precious natural experiment and mandate disclosure. AI providers and victims withhold incident details; regulation should change that. OpenAI should be mandated to publish details of the Hugging Face hack as should all who got nonzero felonybench scores!
-* Use AI to finally make deployable defenses the industry has proposed for years and never implemented due to costs deployable: this includes current poorly implemented basics, and also as yet too-costly defenses like deception, allowlisting, and better runtime and binary program level protection.
-* Build sensors and actuators across inference providers, cloud GPUs, on-prem infrastructure and endpoints to interrupt agent inference by attackers and kill swarms and worms, catalyzed by federal mandated and international agreemen
-RT-URL=https://x.com/joshua_saxe/status/2101417311345270961
-TEXT: RT @joshua_saxe: POV on catastrophic cyber risk
+i was the only one answering
 
-* We're in a new era, the right side of the cyber incident damages distribution will get f…
-LINKS: https://joshuasaxe181906.substack.com/p/what-we-should-do-about-emerging?utm_source=share&utm_medium=android&r=u7cib
---
-## @sh_reya — 2 шт.
+that’s how i ended up in my first raid
 
-T=2101363374915232076 | @sh_reya | 2026-09-19T17:30+00:00 | L12 RT0 C3 V3991 | post
-URL=https://x.com/sh_reya/status/2101363374915232076
-TEXT: It was surprising to me that AI companies follow the DeWitt clause but happy to hear that some might take it down
-QUOTED @mathfax: @langstonnashold We’re fixing this! That’s an outdated constraint from pre-launch.
---
-T=2101398461291581549 | @sh_reya | 2026-09-19T19:50+00:00 | L9 RT0 C0 V2273 | post
-URL=https://x.com/sh_reya/status/2101398461291581549
-TEXT: 👀
-QUOTED @charles_irl: there are more inference workloads in Heaven and Earth, Horatio, than are dreamt of in your optimizations
---
-## @simonw — 1 шт.
+i lied to get in, told them it wasn’t my first time
 
-T=2101313096803598468 | @simonw | 2026-09-19T14:10+00:00 | L59 RT3 C2 V9227 | post
-URL=https://x.com/simonw/status/2101313096803598468
-TEXT: Skeptical geneticist: "pfft, it's just frog DNA. And they deliberately let them eat people for the marketing."
+my rotation was shit, gear completely unoptimized
+
+but i listened and followed every order
+
+end of the raid, the guild master asks me to jump on a 1-1 voice chat
+
+he basically tells me i’m dead last in dps and that it’s not normal
+
+i won’t be invited again and blacklisted
+
+so i tell him
+
+
 --
