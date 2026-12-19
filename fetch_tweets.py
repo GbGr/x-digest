@@ -2,7 +2,7 @@
 """
 X Feed Digest — сборщик сырых данных ленты.
 
-Забирает свежие посты подписок (accounts.txt) через twitterapi.io и складывает:
+Забирает свежие посты подписок (accounts.txt) через Sorsa или twitterapi.io и складывает:
   data/latest.json           — полные данные (машинный формат, на будущее)
   data/archive/<дата>.json   — история
   data/feed/<дата>/index.md  — индекс для утренней задачи Claude
@@ -10,7 +10,8 @@ X Feed Digest — сборщик сырых данных ленты.
   data/feed/latest/…         — копия сегодняшнего под стабильным путём
 
 Дата — по Asia/Saigon (UTC+7). Зависимостей нет, только stdlib.
-Ключ API — в переменной окружения TWITTERAPI_KEY (GitHub Secret, не коммитить!).
+Для Sorsa передайте в окружение SORSA_API_KEY. Каждый запрос страницы расходует квоту.
+Если он не задан, используется прежний TWITTERAPI_KEY. Не храните ключи в коде.
 Самопроверка без сети: TWITTERAPI_SELFTEST=1 python fetch_tweets.py
 """
 
@@ -26,6 +27,7 @@ from pathlib import Path
 
 API_BASE = "https://api.twitterapi.io"
 KEY = os.environ.get("TWITTERAPI_KEY", "")
+SORSA_KEY = os.getenv("SORSA_API_KEY", "").strip()
 SELFTEST = os.environ.get("TWITTERAPI_SELFTEST") == "1"
 WINDOW_HOURS = int(os.environ.get("WINDOW_HOURS", "26"))   # окно с запасом к 24ч
 MAX_PAGES_PER_USER = int(os.environ.get("MAX_PAGES_PER_USER", "6"))
@@ -66,6 +68,49 @@ def api_get(path, **params):
             last = e
             time.sleep(1.6 ** (attempt + 1))
     raise RuntimeError(f"GET {path} не удался после ретраев: {last}")
+
+
+def sorsa_tweet(tw):
+    """Привести пост и вложенные записи к полям, которые ожидает norm."""
+    user = tw.get("user") or {}
+    handle = user.get("username") or "i"
+    tid = str(tw["id"])
+    post = {
+        "id": tid, "author": user, "createdAt": tw.get("created_at"),
+        "url": f"https://x.com/{handle}/status/{tid}", "text": tw.get("full_text"),
+        "isReply": tw.get("is_reply"), "inReplyToUsername": tw.get("in_reply_to_username"),
+        "conversationId": tw.get("conversation_id_str"), "likeCount": tw.get("likes_count"),
+        "retweetCount": tw.get("retweet_count"), "replyCount": tw.get("reply_count"),
+        "viewCount": tw.get("view_count"),
+        "entities": {"urls": [
+            {"url": e["link"]} for e in tw.get("entities") or []
+            if isinstance(e, dict) and e.get("type") == "url" and e.get("link")
+        ]},
+    }
+    for src, dst in (("quoted_status", "quoted_tweet"), ("retweeted_status", "retweeted_tweet")):
+        nested = tw.get(src)
+        if isinstance(nested, dict) and nested.get("id"):
+            post[dst] = sorsa_tweet(nested)
+    return post
+
+
+def sorsa_page(handle, cursor):
+    payload = {"username": handle, "type": "posts", "with_replies": True}
+    if cursor:
+        payload["next_cursor"] = cursor
+    req = urllib.request.Request(
+        "https://api.sorsa.io/v3/user-tweets", data=json.dumps(payload).encode(),
+        headers={"Content-Type": "application/json", "User-Agent": "x-digest/1.0"},
+    )
+    # Не пересылаем ключ при редиректе и не повторяем платный запрос при тайм-ауте.
+    req.add_unredirected_header("ApiKey", SORSA_KEY)
+    with urllib.request.build_opener().open(req, timeout=30) as r:
+        data = json.loads(r.read())
+    return {
+        "tweets": [sorsa_tweet(t) for t in data["tweets"] if isinstance(t, dict) and t.get("id")],
+        "next_cursor": data.get("next_cursor"),
+        "has_next_page": bool(data.get("next_cursor")),
+    }
 
 
 def parse_time(s):
@@ -143,8 +188,9 @@ def fetch_user(handle):
     (старый) твит может стоять первым, поэтому стоп — только когда вся
     страница целиком старше окна."""
     out, cursor = [], ""
+    seen_ids, seen_cursors = set(), set()
     for _page in range(MAX_PAGES_PER_USER):
-        resp = api_get(
+        resp = sorsa_page(handle, cursor) if SORSA_KEY else api_get(
             "/twitter/user/last_tweets",
             userName=handle, cursor=cursor, includeReplies="true",
         )
@@ -158,13 +204,17 @@ def fetch_user(handle):
             if ts is None:
                 continue
             page_times.append(ts)
-            if ts >= SINCE:
+            tid = tw.get("id")
+            if ts >= SINCE and (not tid or tid not in seen_ids):
                 out.append(norm(tw, handle))
+                if tid:
+                    seen_ids.add(tid)
         has_next = bool(tget(resp, "has_next_page", default=tget(container, "has_next_page", default=False)))
         cursor = tget(resp, "next_cursor", default=tget(container, "next_cursor", default="")) or ""
         page_all_old = bool(page_times) and max(page_times) < SINCE
-        if page_all_old or not has_next or not cursor:
+        if page_all_old or not has_next or not cursor or cursor in seen_cursors:
             break
+        seen_cursors.add(cursor)
         time.sleep(0.25)
     return out
 
@@ -382,8 +432,8 @@ def selftest_data():
 def main():
     handles = [h.strip().lstrip("@") for h in (ROOT / "accounts.txt").read_text().split() if h.strip()]
     log(f"Аккаунтов: {len(handles)}; окно: {WINDOW_HOURS}ч; дата дайджеста: {DATE}")
-    if not SELFTEST and not KEY:
-        log("FATAL: нет TWITTERAPI_KEY"); sys.exit(1)
+    if not SELFTEST and not (SORSA_KEY or KEY):
+        log("FATAL: нет SORSA_API_KEY или TWITTERAPI_KEY"); sys.exit(1)
 
     raw_by_user, errors = {}, {}
     if SELFTEST:
